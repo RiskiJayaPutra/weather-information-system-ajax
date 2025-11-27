@@ -46,9 +46,10 @@ Aplikasi ini menggunakan API Open-Meteo untuk mendapatkan data cuaca akurat dan 
 
 ```
 weather-information-system-ajax/
-├── index.html          # Frontend utama aplikasi
-├── weather-api.php     # Backend API untuk data cuaca
-└── README.md          # Dokumentasi proyek
+├── index.html               # Frontend utama aplikasi
+├── weather-api.php          # Backend API untuk data cuaca
+├── Tampilan_Dashboard.png   # Screenshot tampilan dashboard
+└── README.md               # Dokumentasi proyek
 ```
 
 ## Instalasi dan Setup
@@ -161,9 +162,8 @@ Proyek ini menggunakan lisensi MIT untuk penggunaan akademik dan personal.
 ## Pengembang
 
 - **Nama**: Riski Jaya Putra
-- **Institusi**: Universitas
-- **Mata Kuliah**: Pemrograman Web (PPW)
-- **Semester**: 5
+- **Institusi**: Universitas Lampung
+- **Mata Kuliah**: Praktikum Pemrograman Web
 
 ---
 
