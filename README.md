@@ -6,6 +6,10 @@ Weather Information System adalah aplikasi dashboard cuaca real-time yang dikemb
 
 Aplikasi ini menggunakan API Open-Meteo untuk mendapatkan data cuaca akurat dan real-time, dengan antarmuka pengguna yang responsif dan mendukung tema gelap/terang. Semua teks antarmuka telah diterjemahkan ke bahasa Indonesia untuk meningkatkan aksesibilitas pengguna lokal.
 
+## Screenshots
+
+![Tampilan Dashboard](Tampilan_Dashboard.png)
+
 ## Fitur Utama
 
 - **Monitoring Cuaca Real-Time**: Menampilkan kondisi cuaca saat ini termasuk suhu, kelembaban, kecepatan angin, tekanan udara, dan visibilitas
